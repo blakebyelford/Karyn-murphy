@@ -13,10 +13,14 @@ A static mockup of a simpler karynmurphy.com. Every button leads to booking a 30
 
 ## Other files
 
-- `styles.css` – all styling (font: Libre Franklin from Google Fonts)
+- `styles.css` – all styling (font: Libre Franklin from Google Fonts; colors: the Shades of Taupe palette, set at the top of the file)
 - `script.js` – sticky header shadow, hamburger menu on phones
 - `images/favicon.svg` – browser tab icon
 - `images/headshot-placeholder.svg` – shown if her photo can't load
+
+## Photos
+
+Home photos come from Unsplash and are free under the Unsplash License. They load from Unsplash's image server, and each one carries a small photographer credit. To host them in this repo instead, download each one from its Unsplash page into `images/` and change the image address.
 
 ## Deploy
 
