@@ -239,3 +239,52 @@ section { padding: var(--section) 0; }
   }
   .mobile-bar .btn { padding: 12px; }
 }
+
+/* ---------- Town page ---------- */
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.jump a { font-size: 0.88rem; padding: 6px 13px; border-radius: 999px; background: var(--white); border: 1px solid var(--line); color: var(--navy); }
+.jump a:hover { border-color: var(--navy); }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.stat { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; background: var(--white); }
+.stat strong { display: block; font-size: 1.35rem; color: var(--navy); }
+.stat span { font-size: 0.88rem; color: var(--muted); }
+.source { font-size: 0.8rem; color: var(--muted); margin-top: 10px; }
+.chips a { border: 1px solid var(--line); background: var(--white); border-radius: 999px; padding: 7px 15px; font-size: 0.92rem; color: var(--navy); }
+.chips a:hover { border-color: var(--navy); }
+.chips a.current { background: var(--navy); border-color: var(--navy); color: var(--white); }
+
+.price-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.price-table th, .price-table td { padding: 10px 16px; text-align: left; border-bottom: 1px solid var(--line); }
+.price-table th { background: var(--navy); color: var(--white); font-weight: 600; font-size: 0.85rem; }
+.price-table td:last-child, .price-table th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.price-table tr:last-child td { border-bottom: 0; }
+.price-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+details.more-list { margin-top: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+details.more-list summary { cursor: pointer; padding: 14px 18px; font-weight: 600; color: var(--navy); list-style: none; }
+details.more-list summary::-webkit-details-marker { display: none; }
+details.more-list summary::after { content: " +"; color: var(--accent); }
+details.more-list[open] summary::after { content: " –"; }
+details.more-list .list-body { padding: 0 18px 18px; columns: 4 180px; column-gap: 24px; font-size: 0.92rem; color: var(--muted); }
+details.more-list .list-body span { display: block; break-inside: avoid; padding: 2px 0; }
+
+.warn { border-left: 4px solid var(--accent); background: var(--white); padding: 14px 18px; border-radius: 0 var(--radius) var(--radius) 0; font-size: 0.95rem; margin-top: 18px; }
+.places { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.place { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; background: var(--white); }
+.place strong { display: block; color: var(--navy); }
+.place span { display: block; font-size: 0.88rem; color: var(--muted); }
+.school-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.info-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; margin: 0; }
+.info-list div { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.info-list dt { font-weight: 600; color: var(--navy); }
+.info-list dd { margin: 2px 0 0; color: var(--muted); font-size: 0.95rem; }
+
+@media (max-width: 960px) {
+  .stats { grid-template-columns: 1fr 1fr; }
+  .places, .school-grid { grid-template-columns: 1fr 1fr; }
+  .price-cols { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .places, .school-grid, .info-list { grid-template-columns: 1fr; }
+  .price-table th, .price-table td { padding: 9px 12px; }
+}

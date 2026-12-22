@@ -9,6 +9,7 @@ A static mockup of a simpler karynmurphy.com. Every button leads to booking a 30
 - `buying.html` – how buying with Karyn works
 - `investing.html` – how she works with investors
 - `about.html` – her story, how she works, and a short book section
+- `mokena.html` – town guide template, built from her current Mokena guide; copy it for the other 10 towns
 
 ## Other files
 
@@ -24,7 +25,7 @@ Vercel deploys from the `main` branch. Framework preset: **Other**, no build com
 ## Before showing Karyn
 
 - **Photo:** the pages load the image from her current site. To use a new headshot, save it as `images/karyn.jpg` and change the image address in each page.
-- **Placeholders** (marked on the page): Google rating, client reviews, brokerage name and logo.
-- **Links to her current site:** seller guides, buyer guides, investor calculators, community guides, common questions and the book page.
+- **Placeholders** (marked on the page): the client reviews. Hide that section until she has real reviews.
+- **Links to her current site:** the other 10 town guides, seller guides, buyer guides, investor calculators, community guides, common questions and the book page.
 - **Links set to `#`:** client login and privacy policy.
 - Remove the "Concept mockup" banner at the top of each page when it goes live.
