@@ -352,3 +352,7 @@ details.more-list .list-body span { display: block; break-inside: avoid; padding
 @media (max-width: 640px) {
   .outline { grid-template-columns: 1fr; }
 }
+
+/* Round 4: Resources menu sits at the right, so open it right-aligned */
+.nav-links .dropdown-menu { left: auto; right: -16px; }
+@media (max-width: 860px) { .nav-links .dropdown-menu { right: auto; } }
